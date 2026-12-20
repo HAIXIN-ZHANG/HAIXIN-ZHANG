@@ -1,8 +1,29 @@
-# Hi, I’m Haixin
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/perth-mobile.png">
+  <img src="./assets/perth-swan-river.png" width="100%" alt="AI Product Engineering — Jason (Haixin) Zhang, Perth, WA. The Perth skyline and two black swans on the Swan River.">
+</picture>
 
-I build TypeScript web apps and reusable workflows for Codex and Claude Code. I also write about how web systems work and how to verify AI-generated changes.
+I’m a software engineer in Perth, WA. I build AI products and test what happens after an agent gives someone an answer. Can they act on it? What happens if a step fails?
 
-## Selected projects
+## Selected work
 
-- **[SkillDock](https://github.com/HAIXIN-ZHANG/codex-extensions-lab)** · Reusable skills for engineering workflows, workplace writing, and handoffs between AI tools.
-- **[Vibe Coding, Then What?](https://haixin-zhang.github.io/vibe-coding-then-what/)** · A practical book on how web systems work and how to verify AI-generated code. Full Chinese edition, with selected chapters in English. [Follow a course sign-up from the page to the database (中文)](https://haixin-zhang.github.io/vibe-coding-then-what/zh/read/a-page-and-a-system/).
+**[SkillDock](https://github.com/HAIXIN-ZHANG/codex-extensions-lab)** · I build skills for Codex and Claude Code. In a simulated switch between devices, the agent missed a step. I revised the instructions to tell learners to sync on the original device before refreshing on the new one. [See the case](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/667ca6cc95b7628531664778e2b036a45d823962/evals/rewrite-maps/learning.md?plain=1#L59-L69).
+
+<details>
+<summary>How I tested agent replies and protected local data</summary>
+
+**Agent replies.** For SkillDock 0.9.0, I ran each of 39 synthetic cases twice per instruction set. An AI evaluator scored the whole suite and marked 58 of 78 replies as fully passing before the changes and 66 of 78 afterwards. Tools were disabled. In each set, 12 replies were only partly testable. [Evaluation method and results](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/667ca6cc95b7628531664778e2b036a45d823962/docs/validation.md#f7-source-guided-comparison).
+
+**Local data.** A separate [automated test](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/667ca6cc95b7628531664778e2b036a45d823962/tests/learning-progress.test.ts#L105-L124) checks that a conflicting import leaves the existing learning records intact.
+
+</details>
+
+**[AreaScope](https://github.com/HAIXIN-ZHANG/areascope)** · My prototype mistook a corrected quote for a price drop. I changed the review step so Perth home buyers can check the original message and decide what changed. [Try the demo with fictional data](https://haixin-zhang.github.io/areascope/) · [Case study](https://github.com/HAIXIN-ZHANG/areascope/blob/ba2435ded89dc0d2db65ab6680f1c50c150c012b/docs/CASE_STUDY.md)
+
+**[DocHome](https://github.com/HAIXIN-ZHANG/Doc-home)** · I extended a take-home assessment into a file review tool for web studios. A lost database reply can make a successful upload look like a failure. The worker checks for an existing record before retrying. [Recovery test](https://github.com/HAIXIN-ZHANG/Doc-home/blob/8686ab05ae2b2eb7b5d92732cab65766351acaea/apps/api/src/videos/videos.integration.spec.ts#L424-L446)
+
+**[Now That AI Is Here](https://haixin-zhang.github.io/now-that-ai-is-here/books/)** · A website says you’re enrolled. Will the teacher see your name tomorrow? In the first book, I trace that click from the browser to the database. [English chapter](https://haixin-zhang.github.io/now-that-ai-is-here/read/a-page-and-a-system/) · [中文章节](https://haixin-zhang.github.io/now-that-ai-is-here/zh/read/a-page-and-a-system/)
+
+## Get in touch
+
+Adding AI search to an existing product or deciding how to test an AI agent? [Let’s talk on LinkedIn](https://www.linkedin.com/in/haixin-zhang/).
