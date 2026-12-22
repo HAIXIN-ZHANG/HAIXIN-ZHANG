@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/perth-mobile.png">
-  <img src="./assets/perth-swan-river.png" width="100%" alt="AI Product Engineering — Jason (Haixin) Zhang, Perth, WA. The Perth skyline and two black swans on the Swan River.">
+  <img src="./assets/perth-swan-river.png" width="100%" alt="AI Product Engineering — Haixin Zhang, Perth, WA. The Perth skyline and two black swans on the Swan River.">
 </picture>
 
 I’m a software engineer in Perth, WA. I build AI products and test what happens after an agent gives someone an answer. Can they act on it? What happens if a step fails?
